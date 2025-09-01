@@ -24,7 +24,7 @@
 | Private API for task completion & Mitch’s data pulls | $1,000 |
 | Deploy to Render + runbook | $300 |
 | Live test, polish & handoff | $100 |
-| **Total** | **$6,000** |
+| **Total** | **$5,700** |
 
 ### What each line item means (plain‑English)
 - Merge the two scripts into one service: Take `zmailtask.py` and `zelitesecret.py` and combine them into one clean program with shared settings. One schedule, one place to update—less to break.
